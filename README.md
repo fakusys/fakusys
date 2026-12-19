@@ -33,7 +33,7 @@ Construyo productos de punta a punta: producto, diseño, código e infraestructu
 
 - **WeFaber:** [wefaber.net](https://wefaber.net)
 - **Portfolio:** [facupresa.com](https://facupresa.com)
-- **X:** [@faku_sys](https://x.com/faku_sys)
+- **X:** [@fakusys](https://x.com/fakusys)
 - **LinkedIn:** [linkedin.com/in/fakusys](https://www.linkedin.com/in/fakusys)
 - **Mail:** [hola@facupresa.com](mailto:hola@facupresa.com)
 - **GitHub:** [github.com/fakusys](https://github.com/fakusys)
